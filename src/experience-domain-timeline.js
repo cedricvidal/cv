@@ -8,7 +8,7 @@
         "Expert Systems AI",
         "Workflow Systems",
         "Document AI",
-        "Self Driving AI",
+        "Self Driving / Robotics Offboard AI",
         "Generative AI",
         "Agentic AI",
         "Developer Relations"
