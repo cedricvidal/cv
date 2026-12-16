@@ -7,9 +7,10 @@ items:
     customer: Microsoft
     title: Principal Cloud Advocate | SCOPE AX Eval Platform Lead
     responsibilities: |
-      Led engineering for [**SCOPE**](https://microsoft.github.io/scope), Microsoft's open-source **Agent
-      Experience (AX) evaluation platform** for AI product managers, scientists, and builders, helping teams
-      understand whether AI coding agents succeed with their products and what to improve.
+      Tech lead and hands-on contributor on a 4-person engineering team building
+      [**SCOPE**](https://microsoft.github.io/scope), Microsoft's open-source **Agent Experience (AX) evaluation
+      platform** for AI product managers, scientists, and builders, helping teams understand whether AI coding
+      agents succeed with their products and what to improve.
 
       Set the technical direction and roadmap, architecting realistic developer-task evaluation across
       coding agents and turning agent behavior into actionable insight.
@@ -135,8 +136,9 @@ items:
     customer: ArgoAI
     title: Software Engineering Manager II (ML Ops Label Engineering)
     responsibilities: |
-      Focus on **Machine Learning Infrastructure** (**ML Ops**) & **Label Engineering**, spanning **Labeling Data Pipelines**, 
-      **Labeling Tools** and **Labeling Services** teams. Still very hands-on.
+      Took over management of a team of up to 6 engineers focused on **Machine Learning Infrastructure** (**ML Ops**)
+      & **Label Engineering**, spanning **Labeling Data Pipelines**, **Labeling Tools** and **Labeling Services**.
+      Still very hands-on.
 
       Strong impact to scale **labels 400x** and **Daily Active Users 10x**. Example of achievements include:
       - **In-depth knowledge** of Argo ML Labeling Tools and pipelines. Expertise in a wide range of labeling modalities, 
@@ -177,9 +179,9 @@ items:
       platform from first principles, initially using rule-based and **OCR** approaches to secure early customers,
       then leading a transition to **machine-learning–based** systems (**DCNN**, **LSTM**, **data pipelines**) to
       support scale and generalization across countries and document types.
-      - Built and led the **engineering organization from the ground up**, including the **AI Machine Learning
-      engineering team** of 4 ML Engineers, evolving the platform toward **deep learning**–based document
-      understanding to enable international expansion.
+      - Built the **engineering organization from the ground up**, hiring 8 and managing up to 10 engineers,
+      including the **AI Machine Learning engineering team** of 4 ML Engineers, evolving the platform toward
+      **deep learning**–based document understanding to enable international expansion.
       - Led a major architectural redesign of Quicksign's onboarding and workflow engine, introducing
       **event-driven**, **CQRS** and **BPMN**-based **Kafka** micro services architectures to meet strict
       regulatory, auditability, and performance requirements — enabling highly customizable customer workflows
