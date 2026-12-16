@@ -856,7 +856,7 @@ h3 {
 .industry {
   color: #71817e;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
+  font-size: inherit;
   font-style: normal;
   font-weight: 400;
 }
